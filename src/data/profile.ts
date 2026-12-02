@@ -4,10 +4,14 @@ export const profile = {
   fullName: 'Esso-wazam Godson PATAM',
   role: 'Développeur Full-Stack',
   tagline:
-    "Je conçois des sites et applications web rapides, soignés et pensés pour l'utilisateur",
+    "Je conçois des sites web et applications mobiles rapides, soignés et pensés pour l'utilisateur",
   bio: "Développeur full-stack basé à Lomé, j'aide les marques et les entrepreneurs à transformer leurs idées en applications web claires, rapides et agréables à utiliser",
   location: 'Lomé, Togo',
   email: 'patgodson01@gmail.com',
+  phone: '+228 70 11 89 93',
+  phoneRaw: '+22870118993',
+  whatsappMessage:
+    "Bonjour Godson, je vous contacte depuis votre portfolio. J'aimerais discuter de mon projet.",
 }
 
 export const socials = [
