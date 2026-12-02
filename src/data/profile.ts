@@ -15,8 +15,6 @@ export const profile = {
 }
 
 export const techStack = [
-  'HTML',
-  'CSS',
   'JavaScript (ES6+)',
   'React.js',
   'Next.js',
@@ -25,7 +23,6 @@ export const techStack = [
   'NestJS',
   'Python',
   'FastAPI',
-  'Java',
   'Spring Boot',
   'PostgreSQL',
   'MySQL',
@@ -36,16 +33,12 @@ export const techStack = [
   'Docker',
   'Vercel',
   'Netlify',
-  'Git/GitHub',
-  'JWT',
-  'Tests unitaires',
 ] as const
 
 export const skills = [
   { label: 'Développement Web (React / Next.js / Node.js)', value: 95 },
   { label: 'Développement Mobile (React Native / Expo)', value: 70 },
   { label: 'Agents IA & Automatisation', value: 75 },
-  { label: 'DevOps / Gestion serveurs Linux', value: 85 },
 ] as const
 
 export const socials = [
