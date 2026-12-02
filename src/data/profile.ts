@@ -5,7 +5,7 @@ export const profile = {
   role: 'Développeur Full-Stack',
   tagline:
     "Je conçois des sites web et applications mobiles rapides, soignés et pensés pour l'utilisateur",
-  bio: "Développeur full-stack basé à Lomé, j'aide les marques et les entrepreneurs à transformer leurs idées en applications web claires, rapides et agréables à utiliser",
+  bio: "Passionné par la technologie, je suis développeur Full-Stack basé à Lomé, Togo. Je maîtrise le développement d'applications web et mobiles, l'automatisation par agents IA et les solutions de vision par ordinateur. Je livre des projets robustes, scalables et bien documentés, du développement au déploiement en production",
   location: 'Lomé, Togo',
   email: 'patgodson01@gmail.com',
   phone: '+228 70 11 89 93',
@@ -13,6 +13,40 @@ export const profile = {
   whatsappMessage:
     "Bonjour Godson, je vous contacte depuis votre portfolio. J'aimerais discuter de mon projet.",
 }
+
+export const techStack = [
+  'HTML',
+  'CSS',
+  'JavaScript (ES6+)',
+  'React.js',
+  'Next.js',
+  'Angular',
+  'Node.js',
+  'NestJS',
+  'Python',
+  'FastAPI',
+  'Java',
+  'Spring Boot',
+  'PostgreSQL',
+  'MySQL',
+  'SQL Server',
+  'SQLAlchemy',
+  'Supabase',
+  'Firebase',
+  'Docker',
+  'Vercel',
+  'Netlify',
+  'Git/GitHub',
+  'JWT',
+  'Tests unitaires',
+] as const
+
+export const skills = [
+  { label: 'Développement Web (React / Next.js / Node.js)', value: 95 },
+  { label: 'Développement Mobile (React Native / Expo)', value: 70 },
+  { label: 'Agents IA & Automatisation', value: 75 },
+  { label: 'DevOps / Gestion serveurs Linux', value: 85 },
+] as const
 
 export const socials = [
   {
