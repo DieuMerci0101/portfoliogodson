@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { Menu, X } from 'lucide-react'
+import { Code2, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { navLinks } from '../data/profile'
 import { EASE } from '../lib/motion'
@@ -43,9 +43,14 @@ export function Navbar() {
         <a
           href="#top"
           onClick={() => setOpen(false)}
-          className="font-display text-lg font-bold uppercase tracking-[-0.03em] transition-colors duration-300 hover:text-accent md:text-xl"
+          className="group flex items-center gap-2.5"
         >
-          GODSONDEV
+          <span className="grid size-9 place-items-center rounded-xl bg-accent text-paper shadow-[0_8px_18px_-10px_rgba(196,85,47,0.9)] transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-105">
+            <Code2 className="size-5" strokeWidth={2.2} />
+          </span>
+          <span className="font-display text-lg font-bold tracking-[-0.03em] transition-colors duration-300 group-hover:text-accent md:text-xl">
+            Godson<span className="text-accent group-hover:text-ink">Dev</span>
+          </span>
         </a>
 
         <nav aria-label="Navigation principale" className="hidden items-center gap-7 md:flex lg:gap-9">

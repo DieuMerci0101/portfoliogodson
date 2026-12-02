@@ -94,6 +94,28 @@ export const projects: Project[] = [
     year: '2026',
   },
   {
+    id: 'locomo',
+    title: 'LocoMo',
+    category: 'Full-stack',
+    description:
+      'Application de rééducation à domicile : coach IA vocal, détection de mouvement et suivi de progression',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'MediaPipe Pose', 'PWA'],
+    image: '/projects/locomo.jpg',
+    href: 'https://locomo-app.vercel.app/',
+    year: '2025',
+  },
+  {
+    id: 'portfolio',
+    title: 'Portfolio personnel',
+    category: 'Front-end',
+    description:
+      'Portfolio sobre et rapide pour présenter mon profil, mes projets et mes services',
+    tags: ['React', 'TypeScript', 'Tailwind CSS'],
+    image: '/projects/portfolio-godson.jpg',
+    href: 'https://portfoliogodson-jhsv.vercel.app/',
+    year: '2025',
+  },
+  {
     id: 'gestion-projet',
     title: 'Gestion de projets & tâches',
     category: 'Full-stack',
@@ -114,28 +136,6 @@ export const projects: Project[] = [
     image: '/projects/gestion-produit.jpg',
     href: 'https://frontend-produit.vercel.app/',
     year: '2025',
-  },
-  {
-    id: 'portfolio',
-    title: 'Portfolio personnel',
-    category: 'Front-end',
-    description:
-      'Portfolio sobre et rapide pour présenter mon profil, mes projets et mes services',
-    tags: ['React', 'TypeScript', 'Tailwind CSS'],
-    image: '/projects/portfolio-godson.jpg',
-    href: 'https://portfoliogodson-jhsv.vercel.app/',
-    year: '2026',
-  },
-  {
-    id: 'locomo',
-    title: 'LocoMo',
-    category: 'Full-stack',
-    description:
-      'Application de rééducation à domicile : coach IA vocal, détection de mouvement et suivi de progression',
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'MediaPipe Pose', 'PWA'],
-    image: '/projects/locomo.jpg',
-    href: 'https://locomo-app.vercel.app/',
-    year: '2026',
   },
 ]
 

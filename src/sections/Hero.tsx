@@ -1,6 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
-import { SocialLinks } from '../components/SocialLinks'
 import { profile } from '../data/profile'
 
 export function Hero() {
@@ -22,8 +21,8 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <h1 className="mt-4 font-display text-[clamp(2.5rem,6vw,4.6rem)] font-bold uppercase leading-[0.98] tracking-[-0.04em]">
-              GODSONDEV
+            <h1 className="mt-4 font-display text-[clamp(2.5rem,6vw,4.6rem)] font-bold leading-[0.98] tracking-[-0.04em]">
+              Godson<span className="text-accent">Dev</span>
             </h1>
           </Reveal>
 
@@ -54,12 +53,6 @@ export function Hero() {
               >
                 Me contacter
               </a>
-            </div>
-          </Reveal>
-
-          <Reveal delay={0.32}>
-            <div className="mt-9 flex flex-wrap items-center gap-4">
-              <SocialLinks size="sm" />
             </div>
           </Reveal>
         </div>

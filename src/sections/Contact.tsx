@@ -1,6 +1,7 @@
 import { ArrowUpRight, Download, MapPin } from 'lucide-react'
 import { Reveal } from '../components/Reveal'
-import { profile, socials } from '../data/profile'
+import { SocialLinks } from '../components/SocialLinks'
+import { profile } from '../data/profile'
 
 export function Contact() {
   return (
@@ -36,8 +37,8 @@ export function Contact() {
 
           <Reveal delay={0.26}>
             <a
-              href="/CV_Esso-wazam_Godson_PATAM.pdf?v=2"
-              download="CV_Esso-wazam_Godson_PATAM.pdf"
+              href="/CV_Esso-wazam_Godson_PATAM.pdf?v=3"
+              download="CV_Esso-wazam Godson_PATAM.pdf"
               aria-label="Télécharger mon CV au format PDF"
               className="mt-8 inline-flex items-center gap-2 rounded-full border border-line bg-paper-soft px-6 py-3.5 text-sm font-semibold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-accent hover:text-accent"
             >
@@ -53,20 +54,7 @@ export function Contact() {
           </Reveal>
 
           <Reveal delay={0.18}>
-            <div className="mt-4 flex flex-col divide-y divide-line border-y border-line">
-              {socials.map((social) => (
-                <a
-                  key={social.name}
-                  href={social.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="group flex items-center justify-between gap-4 py-3.5 text-base font-medium text-ink transition-all duration-300 hover:pl-1 hover:text-accent"
-                >
-                  <span>{social.name}</span>
-                  <ArrowUpRight className="size-4 shrink-0 text-ink/50 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
-                </a>
-              ))}
-            </div>
+            <SocialLinks className="mt-4" />
           </Reveal>
 
           <Reveal delay={0.24}>
