@@ -148,7 +148,7 @@ export type TimelineEntry = {
 
 export const experiences: TimelineEntry[] = [
   {
-    date: 'Juin 2026 – Sept. 2026',
+    date: 'Juin – Septembre 2026',
     title: 'Développeur Full-Stack',
     company: 'Numerum Dev Center, Adidogomé — Lomé',
     description:
@@ -172,14 +172,14 @@ export const education: TimelineEntry[] = [
       "Formation en génie logiciel couvrant l'algorithmique, les bases de données, les réseaux et le développement d'applications web et mobiles",
   },
   {
-    date: 'Déc. 2025',
+    date: 'Décembre 2025',
     title: 'Attestation de participant',
     company: 'Compassion International Togo, CFDEPT — Adakapké (Kpélé)',
     description:
       'Formation intensive de 7 jours axée sur le leadership, la discipline personnelle, le travail en équipe, la solidarité et la résilience',
   },
   {
-    date: 'Nov. 2025',
+    date: 'Novembre 2025',
     title: 'Certifications Coursera',
     company: 'Coursera, en ligne',
     description: 'Gestion de projet, cloud computing et cybersécurité',
