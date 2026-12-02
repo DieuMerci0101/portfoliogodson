@@ -18,7 +18,6 @@ export function SocialLinks({ dark = false, className = '', size = 'md' }: Socia
           rel="noreferrer"
           aria-label={social.name}
           title={social.name}
-          data-cursor="hover"
           className={`grid place-items-center rounded-full border transition-all duration-300 hover:-translate-y-0.5 ${
             size === 'sm' ? 'size-10' : 'size-11'
           } ${

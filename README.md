@@ -2,16 +2,15 @@
 
 Portfolio personnel de **Godson PATAM**, développeur full-stack à Lomé (Togo).
 
-Design éditorial et chaleureux : papier, encre, terracotta, grande typographie, animations
-au scroll, curseur personnalisé, grain, badges flottants et cartes projets avec de vrais
-aperçus. Le site est **100 % responsive** (testé de 320 px à 1440 px).
+Site vitrine simple et responsive : page unique, texte noir sur fond clair, photo, projets,
+services et contact. Pas de surcharge visuelle — l'essentiel, lisible et rapide.
 
 ## Stack
 
 - React 19 + TypeScript
 - Vite 6
 - Tailwind CSS 4
-- Framer Motion 14
+- Framer Motion
 - lucide-react
 
 ## Lancer le projet
@@ -19,12 +18,11 @@ aperçus. Le site est **100 % responsive** (testé de 320 px à 1440 px).
 Prérequis : [Node.js](https://nodejs.org/) 20 ou plus récent.
 
 ```bash
-cd "C:/Users/Godson/Documents/New OpenCode Project/portfolio-godson"
 npm install
 npm run dev
 ```
 
-Puis ouvrir **http://localhost:5173** dans le navigateur.
+Puis ouvrir **http://localhost:5173**.
 
 > Si le port 5173 est déjà utilisé : `npm run dev -- --port 5174`
 
@@ -39,15 +37,12 @@ Le dossier `dist/` contient le site prêt à être hébergé.
 
 ## Où modifier le contenu
 
-Tout le contenu personnel est centralisé dans un seul fichier :
+Tout le contenu personnel est centralisé dans `src/data/profile.ts` :
 
-`src/data/profile.ts`
-
-- `profile` : nom, rôle, bio, téléphone, email, localisation.
+- `profile` : nom, rôle, phrase d'accroche, bio, email, localisation.
 - `socials` : LinkedIn, GitHub, YouTube, Facebook, Instagram, TikTok.
 - `projects` : projets, descriptions, tags, liens et captures.
 - `services` : les 4 blocs de services.
-- `marqueeTech` : technologies du bandeau défilant.
 
 ### Remplacer les images
 
@@ -70,12 +65,12 @@ portfolio-godson/
 │  ├─ favicon.svg
 │  └─ projects/            # captures des projets
 ├─ src/
-│  ├─ components/          # navbar, curseur, loader, animations, icônes…
+│  ├─ components/          # navbar, footer, liens sociaux, animations, icônes
 │  ├─ data/profile.ts      # tout le contenu
 │  ├─ lib/motion.ts        # courbes d'animation
 │  ├─ sections/            # Hero, About, Projects, Services, Contact
 │  ├─ App.tsx
-│  ├─ index.css            # thème Tailwind, textures, animations
+│  ├─ index.css            # thème Tailwind
 │  └─ main.tsx
 ├─ index.html
 └─ vite.config.ts
@@ -83,21 +78,21 @@ portfolio-godson/
 
 ## Déploiement
 
+### Vercel
+
+Importer le dépôt sur Vercel : Vite est détecté automatiquement
+(build `npm run build`, output `dist`).
+
 ### Netlify
 
 - Build command : `npm run build`
 - Publish directory : `dist`
 
-### Vercel
-
-Importer le dossier sur Vercel : Vite est détecté automatiquement
-(build `npm run build`, output `dist`).
-
 ## Accessibilité & performances
 
-- Navigation clavier et `:focus-visible` soignés.
+- Navigation clavier, lien « Aller au contenu » et `:focus-visible` soignés.
 - Respect de `prefers-reduced-motion`.
-- Images optimisées (poids total des aperçus projets < 500 Ko).
+- Contrastes élevés et taille de texte minimale de 11 px.
 - Aucun débordement horizontal de 320 px à 1440 px.
 - Textes alternatifs sur les images et libellés ARIA sur les liens sociaux.
 
