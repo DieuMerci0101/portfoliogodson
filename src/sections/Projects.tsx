@@ -38,16 +38,16 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/65 via-ink/5 to-transparent opacity-80" />
 
             <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
-              <span className="rounded-full bg-paper/95 px-2.5 py-1.5 font-mono text-[8px] uppercase tracking-[0.14em] text-ink/70 backdrop-blur">
+              <span className="rounded-full bg-paper/95 px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-ink/80 backdrop-blur">
                 Projet réel
               </span>
-              <span className="rounded-full border border-paper/20 bg-ink/50 px-2.5 py-1.5 font-mono text-[8px] uppercase tracking-[0.14em] text-paper backdrop-blur">
+              <span className="rounded-full border border-paper/20 bg-ink/50 px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-paper backdrop-blur">
                 {project.year}
               </span>
             </div>
 
             <div className="absolute inset-x-3 bottom-3 flex items-end justify-between gap-3">
-              <span className="rounded-full border border-paper/25 bg-ink/40 px-2.5 py-1.5 font-mono text-[8px] uppercase tracking-[0.14em] text-paper backdrop-blur">
+              <span className="rounded-full border border-paper/25 bg-ink/40 px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-paper backdrop-blur">
                 {project.category}
               </span>
               <span className="project-arrow grid size-10 place-items-center rounded-full bg-paper text-ink md:size-11">
@@ -61,11 +61,11 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               <h3 className="font-display text-xl font-semibold tracking-[-0.03em] md:text-2xl">
                 {project.title}
               </h3>
-              <p className="mt-2 max-w-md text-[13px] leading-relaxed text-ink/55">
+              <p className="mt-2 max-w-md text-[15px] leading-relaxed text-ink/70">
                 {project.description}
               </p>
             </div>
-            <span className="pt-1 font-mono text-[9px] text-ink/30">
+            <span className="pt-1 font-mono text-[11px] text-ink/45">
               {String(index + 1).padStart(2, '0')}
             </span>
           </div>
@@ -74,7 +74,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             {project.tags.map((tag) => (
               <span
                 key={tag}
-                className="rounded-full border border-ink/10 bg-paper/60 px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.1em] text-ink/50"
+                className="rounded-full border border-ink/10 bg-paper/60 px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.1em] text-ink/65"
               >
                 {tag}
               </span>
@@ -103,7 +103,7 @@ export function Projects() {
               className="max-w-3xl font-display text-[clamp(2.35rem,5.2vw,4.7rem)] font-semibold leading-[0.95] tracking-[-0.045em]"
             />
             <Reveal delay={0.15}>
-              <p className="mt-5 max-w-xl text-sm leading-relaxed text-ink/55 md:text-base">
+              <p className="mt-5 max-w-xl text-base leading-relaxed text-ink/70 md:text-lg">
                 Une sélection de plateformes et d'applications conçues du front-end au back-end,
                 avec une attention particulière à l'expérience utilisateur.
               </p>
@@ -121,7 +121,7 @@ export function Projects() {
                       type="button"
                       onClick={() => setFilter(category)}
                       aria-pressed={active}
-                      className="relative shrink-0 rounded-full px-3.5 py-2 font-mono text-[9px] uppercase tracking-[0.1em] transition-colors"
+                      className="relative shrink-0 rounded-full px-3.5 py-3 font-mono text-[11px] uppercase tracking-[0.1em] transition-colors"
                     >
                       {active && (
                         <motion.span
@@ -130,7 +130,7 @@ export function Projects() {
                           transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                         />
                       )}
-                      <span className={`relative ${active ? 'text-paper' : 'text-ink/55'}`}>
+                      <span className={`relative ${active ? 'text-paper' : 'text-ink/70'}`}>
                         {category}
                       </span>
                     </button>
@@ -141,7 +141,7 @@ export function Projects() {
                 href="https://github.com/DieuMerci0101"
                 target="_blank"
                 rel="noreferrer"
-                className="group inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2.5 font-mono text-[9px] uppercase tracking-[0.1em] text-ink/60 transition hover:border-ink hover:bg-ink hover:text-paper"
+                className="group inline-flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.1em] text-ink/70 transition hover:border-ink hover:bg-ink hover:text-paper"
               >
                 GitHub
                 <ArrowUpRight className="size-3.5 transition group-hover:rotate-45" />
@@ -150,7 +150,7 @@ export function Projects() {
           </Reveal>
         </div>
 
-        <div className="mt-10 flex items-center justify-between border-t border-line pt-4 font-mono text-[9px] uppercase tracking-[0.16em] text-ink/35">
+        <div className="mt-10 flex items-center justify-between border-t border-line pt-4 font-mono text-[11px] uppercase tracking-[0.1em] text-ink/50">
           <span>{filtered.length} projets sélectionnés</span>
           <span className="hidden sm:block">2024 — 2026</span>
         </div>

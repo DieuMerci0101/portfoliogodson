@@ -7,7 +7,7 @@ type RotatingBadgeProps = {
 }
 
 export function RotatingBadge({
-  text = 'DÉVELOPPEUR FULL-STACK • LOMÉ, TOGO • DISPONIBLE • ',
+  text = 'DÉVELOPPEUR FULL-STACK • LOMÉ, TOGO • ',
   className = '',
 }: RotatingBadgeProps) {
   const pathId = `circle-${useId().replace(/:/g, '')}`
@@ -21,7 +21,7 @@ export function RotatingBadge({
             d="M 80,80 m -58,0 a 58,58 0 1,1 116,0 a 58,58 0 1,1 -116,0"
           />
         </defs>
-        <text className="fill-current font-mono text-[8.3px] uppercase tracking-[0.28em]">
+        <text className="fill-current font-mono text-[10px] uppercase tracking-[0.2em]">
           <textPath href={`#${pathId}`}>{text}</textPath>
         </text>
       </svg>

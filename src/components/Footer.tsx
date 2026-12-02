@@ -14,7 +14,7 @@ export function Footer() {
               </span>
               <span className="font-display text-base font-bold tracking-tight">GODSON PATAM</span>
             </a>
-            <p className="mt-5 text-sm leading-relaxed text-ink/55">
+            <p className="mt-5 text-sm leading-relaxed text-ink/70">
               Développeur full-stack basé à Lomé. Je conçois des applications web rapides,
               accessibles et pensées pour durer.
             </p>
@@ -23,13 +23,13 @@ export function Footer() {
 
           <div className="grid grid-cols-2 gap-x-10 gap-y-3 sm:grid-cols-3 lg:gap-x-16">
             <div>
-              <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-ink/35">Navigation</p>
-              <div className="mt-4 flex flex-col gap-2.5">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink/50">Navigation</p>
+              <div className="mt-3 flex flex-col gap-0.5">
                 {navLinks.slice(0, 3).map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
-                    className="link-line w-fit text-sm text-ink/65 transition hover:text-ink"
+                    className="link-line w-fit py-2 text-sm text-ink/75 transition hover:text-ink"
                   >
                     {link.label}
                   </a>
@@ -37,36 +37,36 @@ export function Footer() {
               </div>
             </div>
             <div>
-              <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-ink/35">Liens</p>
-              <div className="mt-4 flex flex-col gap-2.5">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink/50">Liens</p>
+              <div className="mt-3 flex flex-col gap-0.5">
                 {navLinks.slice(3).map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
-                    className="link-line w-fit text-sm text-ink/65 transition hover:text-ink"
+                    className="link-line w-fit py-2 text-sm text-ink/75 transition hover:text-ink"
                   >
                     {link.label}
                   </a>
                 ))}
                 <a
-                  href="/CV_Esso-wazam_Godson_PATAM.pdf"
-                  download
-                  className="link-line w-fit text-sm text-ink/65 transition hover:text-ink"
+                  href="/CV_Esso-wazam_Godson_PATAM.pdf?v=2"
+                  download="CV_Esso-wazam_Godson_PATAM.pdf"
+                  className="link-line w-fit py-2 text-sm text-ink/75 transition hover:text-ink"
                 >
                   Télécharger le CV
                 </a>
               </div>
             </div>
             <div className="col-span-2 sm:col-span-1">
-              <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-ink/35">Contact</p>
-              <div className="mt-4 flex flex-col gap-2.5 text-sm text-ink/65">
-                <a href={`mailto:${profile.email}`} className="link-line w-fit hover:text-ink">
+              <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink/50">Contact</p>
+              <div className="mt-3 flex flex-col gap-0.5 text-sm text-ink/75">
+                <a href={`mailto:${profile.email}`} className="link-line w-fit py-2 hover:text-ink">
                   {profile.email}
                 </a>
-                <a href={`tel:${profile.phoneRaw}`} className="link-line w-fit hover:text-ink">
+                <a href={`tel:${profile.phoneRaw}`} className="link-line w-fit py-2 hover:text-ink">
                   {profile.phone}
                 </a>
-                <span>{profile.location}</span>
+                <span className="py-2">{profile.location}</span>
               </div>
             </div>
           </div>
@@ -78,7 +78,7 @@ export function Footer() {
           </p>
         </div>
 
-        <div className="mt-8 flex flex-col gap-4 border-t border-line pt-5 text-[11px] text-ink/45 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-4 border-t border-line pt-5 text-[11px] text-ink/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Godson PATAM. Tous droits réservés.</p>
           <p className="flex items-center gap-1.5">
             Codé avec <span className="text-accent">♥</span> et beaucoup de café.
@@ -86,7 +86,7 @@ export function Footer() {
           <a
             href="#top"
             data-cursor="hover"
-            className="group flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.16em] text-ink/50 transition hover:text-ink"
+            className="group flex items-center gap-2 py-2 font-mono text-[11px] uppercase tracking-[0.1em] text-ink/65 transition hover:text-ink"
           >
             Retour en haut
             <span className="grid size-7 place-items-center rounded-full border border-ink/15 transition group-hover:bg-ink group-hover:text-paper">

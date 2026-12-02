@@ -65,7 +65,7 @@ export function Navbar() {
               <span className="block font-display text-[13px] font-bold tracking-tight md:text-sm">
                 GODSON PATAM
               </span>
-              <span className="mt-1 hidden font-mono text-[8px] uppercase tracking-[0.2em] text-ink/45 sm:block">
+              <span className="mt-1 hidden font-mono text-[11px] uppercase tracking-[0.12em] text-ink/60 sm:block">
                 Développeur full-stack
               </span>
             </span>
@@ -77,10 +77,10 @@ export function Navbar() {
                 key={link.href}
                 href={link.href}
                 data-cursor="hover"
-                className="group relative flex items-baseline gap-1 font-mono text-[10px] uppercase tracking-[0.18em] text-ink/60 transition-colors hover:text-ink"
+                className="group relative flex items-baseline gap-1 font-mono text-[11px] uppercase tracking-[0.12em] text-ink/70 transition-colors hover:text-ink"
               >
                 {link.label}
-                <sup className="text-[8px] text-accent">{link.index}</sup>
+                <sup className="text-[11px] text-accent">{link.index}</sup>
                 <span className="absolute -bottom-1 left-0 h-px w-full origin-right scale-x-0 bg-accent transition-transform duration-500 group-hover:origin-left group-hover:scale-x-100" />
               </a>
             ))}
@@ -150,12 +150,12 @@ export function Navbar() {
                   className="group flex items-center justify-between border-b border-paper/10 py-3"
                 >
                   <span className="flex items-start gap-3">
-                    <span className="mt-2 font-mono text-[10px] text-accent">{link.index}</span>
+                    <span className="mt-2 font-mono text-[11px] text-accent">{link.index}</span>
                     <span className="font-display text-[clamp(2.3rem,10vw,4rem)] font-semibold leading-none tracking-[-0.04em] transition-colors group-hover:text-accent">
                       {link.label}
                     </span>
                   </span>
-                  <ArrowUpRight className="size-6 text-paper/30 transition group-hover:rotate-45 group-hover:text-accent" />
+                  <ArrowUpRight className="size-6 text-paper/50 transition group-hover:rotate-45 group-hover:text-accent" />
                 </motion.a>
               ))}
             </nav>
@@ -163,13 +163,13 @@ export function Navbar() {
             <div className="relative flex flex-col gap-4 border-t border-paper/10 px-6 py-6">
               <a
                 href={`mailto:${profile.email}`}
-                className="w-fit font-mono text-[11px] uppercase tracking-[0.12em] text-paper/65 hover:text-paper"
+                className="w-fit font-mono text-[11px] uppercase tracking-[0.12em] text-paper/75 hover:text-paper"
               >
                 {profile.email}
               </a>
               <a
                 href={`tel:${profile.phoneRaw}`}
-                className="w-fit font-mono text-[11px] uppercase tracking-[0.12em] text-paper/65 hover:text-paper"
+                className="w-fit font-mono text-[11px] uppercase tracking-[0.12em] text-paper/75 hover:text-paper"
               >
                 {profile.phone}
               </a>

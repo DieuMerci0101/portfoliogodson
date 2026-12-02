@@ -21,13 +21,13 @@ export function About() {
             />
 
             <Reveal delay={0.15}>
-              <p className="mt-7 max-w-xl text-[15px] leading-relaxed text-ink/60 md:text-lg">
+              <p className="mt-7 max-w-xl text-base leading-relaxed text-ink/70 md:text-lg">
                 {profile.bio}
               </p>
             </Reveal>
 
             <Reveal delay={0.2}>
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink/45">
+              <p className="mt-4 max-w-xl text-base leading-relaxed text-ink/60">
                 Du design à la mise en ligne, je m'occupe de tout — avec le souci du détail et de
                 l'expérience utilisateur.
               </p>
@@ -38,7 +38,7 @@ export function About() {
                 {focus.map((item) => (
                   <span
                     key={item}
-                    className="rounded-full border border-ink/12 bg-paper px-3.5 py-2 font-mono text-[9px] uppercase tracking-[0.14em] text-ink/60"
+                    className="rounded-full border border-ink/12 bg-paper px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink/70"
                   >
                     {item}
                   </span>
@@ -66,7 +66,7 @@ export function About() {
                 <div className="pointer-events-none absolute -right-16 -top-16 size-56 rounded-full bg-accent/20 blur-3xl" />
                 <div className="pointer-events-none absolute -bottom-20 -left-10 size-48 rounded-full bg-olive/20 blur-3xl" />
 
-                <div className="relative flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.18em] text-paper/45">
+                <div className="relative flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-paper/65">
                   <Sparkles className="size-3.5 text-accent" />
                   Ma façon de travailler
                 </div>
@@ -78,7 +78,7 @@ export function About() {
                 <div className="relative mt-10 flex items-end justify-between gap-4 border-t border-paper/10 pt-5">
                   <div>
                     <p className="font-display text-lg font-semibold">Godson Patam</p>
-                    <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.16em] text-paper/40">
+                    <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.1em] text-paper/60">
                       Développeur full-stack · Lomé
                     </p>
                   </div>

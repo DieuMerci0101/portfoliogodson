@@ -32,7 +32,7 @@ export function Services() {
               />
 
               <Reveal delay={0.15}>
-                <p className="mt-6 max-w-sm text-sm leading-relaxed text-paper/50">
+                <p className="mt-6 max-w-sm text-base leading-relaxed text-paper/70">
                   Une idée ou un besoin ? Je vous accompagne de la conception à la mise en ligne.
                 </p>
               </Reveal>
@@ -58,8 +58,8 @@ export function Services() {
                   <div className="service-row group -mx-3 rounded-2xl border-t border-paper/15 px-3 py-7 transition-colors duration-500 hover:bg-paper/[0.045] md:-mx-6 md:px-6 md:py-9">
                     <div className="grid grid-cols-[auto_1fr_auto] items-start gap-4 md:gap-7">
                       <div className="flex flex-col items-center gap-3 pt-1">
-                        <span className="font-mono text-[10px] text-accent">{service.number}</span>
-                        <span className="grid size-9 place-items-center rounded-full border border-paper/15 text-paper/45 transition-colors duration-500 group-hover:border-accent/50 group-hover:text-accent">
+                        <span className="font-mono text-[11px] text-accent">{service.number}</span>
+                        <span className="grid size-9 place-items-center rounded-full border border-paper/15 text-paper/65 transition-colors duration-500 group-hover:border-accent/50 group-hover:text-accent">
                           <Icon className="size-4" strokeWidth={1.7} />
                         </span>
                       </div>
@@ -68,14 +68,14 @@ export function Services() {
                         <h3 className="font-display text-[clamp(1.4rem,2.6vw,2.15rem)] font-semibold tracking-[-0.03em] transition-colors duration-500 group-hover:text-accent">
                           {service.title}
                         </h3>
-                        <p className="mt-2.5 max-w-xl text-[13px] leading-relaxed text-paper/50 md:text-sm">
+                        <p className="mt-2.5 max-w-xl text-[15px] leading-relaxed text-paper/70 md:text-base">
                           {service.description}
                         </p>
                         <div className="mt-4 flex flex-wrap gap-1.5">
                           {service.tags.map((tag) => (
                             <span
                               key={tag}
-                              className="rounded-full border border-paper/10 px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.1em] text-paper/40"
+                              className="rounded-full border border-paper/10 px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.1em] text-paper/60"
                             >
                               {tag}
                             </span>

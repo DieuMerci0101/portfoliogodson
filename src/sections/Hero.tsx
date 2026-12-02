@@ -52,7 +52,7 @@ export function Hero({ ready }: HeroProps) {
         <div className="hero-glow pointer-events-none absolute inset-0" />
         <div className="bg-grid pointer-events-none absolute inset-0 opacity-45 [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_78%)]" />
 
-        <span className="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 font-mono text-[9px] uppercase tracking-[0.42em] text-ink/20 [writing-mode:vertical-rl] xl:block">
+        <span className="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 font-mono text-[11px] uppercase tracking-[0.42em] text-ink/35 [writing-mode:vertical-rl] xl:block">
           Portfolio · 2026
         </span>
 
@@ -61,7 +61,7 @@ export function Hero({ ready }: HeroProps) {
             initial={{ opacity: 0, y: 14 }}
             animate={ready ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, ease: EASE }}
-            className="font-mono text-[9px] uppercase tracking-[0.22em] text-ink/50"
+            className="font-mono text-[11px] uppercase tracking-[0.14em] text-ink/65"
           >
             Développeur full-stack <span className="text-accent">·</span> Lomé, Togo
           </motion.p>
@@ -98,7 +98,7 @@ export function Hero({ ready }: HeroProps) {
               fetchPriority="high"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/30 via-transparent to-transparent" />
-            <span className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-paper/30 bg-ink/40 px-3 py-1.5 font-mono text-[8px] uppercase tracking-[0.18em] text-paper backdrop-blur-md">
+            <span className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-paper/30 bg-ink/40 px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-paper backdrop-blur-md">
               Godson · Lomé
             </span>
           </div>
@@ -109,7 +109,7 @@ export function Hero({ ready }: HeroProps) {
             className="absolute -left-4 top-[22%] z-30 hidden rotate-[-6deg] items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-paper shadow-soft sm:flex lg:-left-10"
           >
             <Code2 className="size-3.5 text-accent" />
-            <span className="font-mono text-[9px] uppercase tracking-[0.16em]">Full-Stack</span>
+            <span className="font-mono text-[11px] uppercase tracking-[0.1em]">Full-Stack</span>
           </motion.div>
 
           <motion.div
@@ -118,12 +118,12 @@ export function Hero({ ready }: HeroProps) {
             className="absolute -right-3 bottom-[24%] z-30 rotate-3 rounded-2xl border border-ink/10 bg-paper-soft/95 px-4 py-3 text-left shadow-card backdrop-blur lg:-right-12"
           >
             <p className="font-display text-2xl font-bold leading-none">2+</p>
-            <p className="mt-1 font-mono text-[8px] uppercase tracking-[0.14em] text-ink/50">
+            <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.08em] text-ink/65">
               ans d'expérience
             </p>
           </motion.div>
 
-          <RotatingBadge className="absolute -right-10 top-[4%] hidden size-24 text-ink/45 xl:grid" />
+          <RotatingBadge className="absolute -right-10 top-[4%] hidden size-24 text-ink/60 xl:grid" />
 
           <span className="absolute -left-8 top-[8%] hidden animate-float text-4xl text-accent lg:block">
             ✳
@@ -131,10 +131,10 @@ export function Hero({ ready }: HeroProps) {
         </motion.div>
 
         <div className="absolute bottom-20 left-8 z-30 hidden max-w-[250px] lg:block">
-          <p className="font-mono text-[9px] uppercase tracking-[0.24em] text-accent">
+          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
             {profile.role}
           </p>
-          <p className="mt-3 text-[13px] leading-relaxed text-ink/60">
+          <p className="mt-3 text-[15px] leading-relaxed text-ink/70">
             Je transforme des idées en applications web rapides, fiables et soignées.
           </p>
           <Magnetic className="mt-5 w-fit" strength={0.18}>
@@ -153,7 +153,7 @@ export function Hero({ ready }: HeroProps) {
 
         <div className="absolute bottom-20 right-8 z-30 hidden flex-col items-end gap-5 lg:flex">
           <SocialLinks size="sm" />
-          <p className="flex items-center justify-end gap-1.5 font-mono text-[9px] uppercase tracking-[0.16em] text-ink/55">
+          <p className="flex items-center justify-end gap-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-ink/70">
             <MapPin className="size-3 text-accent" />
             {profile.location}
           </p>
@@ -161,7 +161,7 @@ export function Hero({ ready }: HeroProps) {
 
         <a
           href="#apropos"
-          className="absolute bottom-7 left-8 z-30 hidden items-center gap-3 font-mono text-[8px] uppercase tracking-[0.2em] text-ink/35 transition hover:text-ink lg:flex"
+          className="absolute bottom-7 left-8 z-30 hidden items-center gap-3 font-mono text-[11px] uppercase tracking-[0.12em] text-ink/50 transition hover:text-ink lg:flex"
         >
           <span className="grid size-7 place-items-center rounded-full border border-ink/15">
             <ArrowDown className="size-3" />
@@ -170,10 +170,10 @@ export function Hero({ ready }: HeroProps) {
         </a>
 
         <div className="relative z-30 px-5 pb-8 pt-8 text-center lg:hidden">
-          <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-accent">
+          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
             Développeur full-stack · Lomé
           </p>
-          <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-ink/60">
+          <p className="mx-auto mt-3 max-w-md text-base leading-relaxed text-ink/70">
             {profile.tagline}
           </p>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">

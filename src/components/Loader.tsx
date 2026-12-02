@@ -65,11 +65,11 @@ export function Loader({ onDone }: LoaderProps) {
           <span className="grid size-10 place-items-center rounded-xl bg-paper font-display text-lg font-bold text-ink">
             G<span className="text-accent">.</span>
           </span>
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-paper/50">
+          <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-paper/70">
             Portfolio 2026
           </span>
         </span>
-        <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-paper/35">
+        <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-paper/55">
           Lomé · Togo
         </span>
       </div>
@@ -81,13 +81,13 @@ export function Loader({ onDone }: LoaderProps) {
           <br />
           PATAM<span className="text-accent">.</span>
         </p>
-        <p className="mt-8 max-w-xs font-mono text-[9px] uppercase leading-relaxed tracking-[0.22em] text-paper/40">
+        <p className="mt-8 max-w-xs font-mono text-[11px] uppercase leading-relaxed tracking-[0.14em] text-paper/60">
           Développeur full-stack · Chargement de l'expérience
         </p>
       </div>
 
       <div className="relative px-5 pb-6 md:px-8 md:pb-8">
-        <div className="flex items-end justify-between font-mono text-[10px] uppercase tracking-[0.2em] text-paper/45">
+        <div className="flex items-end justify-between font-mono text-[11px] uppercase tracking-[0.12em] text-paper/65">
           <span>Prêt à construire</span>
           <span className="font-display text-4xl font-semibold tracking-tight text-paper md:text-5xl">
             {progress}

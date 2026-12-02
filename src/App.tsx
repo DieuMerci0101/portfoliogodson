@@ -41,6 +41,13 @@ export default function App() {
     <div className="relative min-h-screen overflow-x-clip bg-paper">
       <AnimatePresence>{loading && <Loader onDone={handleLoaded} />}</AnimatePresence>
 
+      <a
+        href="#apropos"
+        className="sr-only rounded-full bg-ink px-5 py-3 text-sm font-semibold text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100]"
+      >
+        Aller au contenu
+      </a>
+
       <ScrollProgress />
       <Cursor />
       <Navbar />

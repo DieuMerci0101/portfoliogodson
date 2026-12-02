@@ -45,8 +45,8 @@ export const socials = [
   },
   {
     name: 'TikTok',
-    href: 'https://www.tiktok.com/@godson01_1?_r=1&_t=ZS-9BD52R2hnzF',
-    handle: '@godson01_1',
+    href: 'https://www.tiktok.com/@test.unitaire?_r=1&_t=ZS-9Bt7CHRC55C',
+    handle: '@test.unitaire',
     color: '#161513',
   },
 ] as const

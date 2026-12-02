@@ -50,7 +50,7 @@ export function Contact() {
           <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-6">
               <Reveal delay={0.1}>
-                <p className="max-w-md text-sm leading-relaxed text-paper/55 md:text-base">
+                <p className="max-w-md text-base leading-relaxed text-paper/70 md:text-lg">
                   Une idée, un projet ou une simple question ? Écrivez-moi, je vous répondrai
                   avec plaisir.
                 </p>
@@ -64,7 +64,7 @@ export function Contact() {
                       data-cursor="hover"
                       className="min-w-0 flex-1"
                     >
-                      <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-paper/35">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-paper/55">
                         Email
                       </span>
                       <span className="mt-1 block truncate font-display text-lg font-medium tracking-[-0.02em] transition-colors group-hover:text-accent md:text-2xl">
@@ -75,10 +75,10 @@ export function Contact() {
                       type="button"
                       onClick={copyEmail}
                       aria-label={copied ? 'Email copié' : "Copier l'adresse email"}
-                      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2 font-mono text-[8px] uppercase tracking-[0.1em] transition ${
+                      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2.5 font-mono text-[11px] uppercase tracking-[0.1em] transition ${
                         copied
                           ? 'border-accent bg-accent text-paper'
-                          : 'border-paper/20 text-paper/55 hover:border-paper/50 hover:text-paper'
+                          : 'border-paper/20 text-paper/70 hover:border-paper/50 hover:text-paper'
                       }`}
                     >
                       {copied ? <Check className="size-3" /> : <Copy className="size-3" />}
@@ -92,28 +92,28 @@ export function Contact() {
                     className="group flex items-center justify-between gap-4 border-b border-paper/15 py-4"
                   >
                     <span>
-                      <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-paper/35">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-paper/55">
                         Téléphone
                       </span>
                       <span className="mt-1 block font-display text-lg font-medium tracking-[-0.02em] transition-colors group-hover:text-accent md:text-2xl">
                         {profile.phone}
                       </span>
                     </span>
-                    <span className="grid size-9 place-items-center rounded-full border border-paper/15 text-paper/45 transition group-hover:border-accent group-hover:bg-accent group-hover:text-paper">
+                    <span className="grid size-9 place-items-center rounded-full border border-paper/15 text-paper/65 transition group-hover:border-accent group-hover:bg-accent group-hover:text-paper">
                       <Phone className="size-3.5" />
                     </span>
                   </a>
 
                   <div className="flex items-center justify-between gap-4 py-4">
                     <span>
-                      <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-paper/35">
+                      <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-paper/55">
                         Localisation
                       </span>
                       <span className="mt-1 block font-display text-lg font-medium tracking-[-0.02em] md:text-2xl">
                         {profile.location}
                       </span>
                     </span>
-                    <span className="grid size-9 place-items-center rounded-full border border-paper/15 text-paper/45">
+                    <span className="grid size-9 place-items-center rounded-full border border-paper/15 text-paper/65">
                       <MapPin className="size-3.5" />
                     </span>
                   </div>
@@ -132,16 +132,17 @@ export function Contact() {
                   </a>
                   <a
                     href={`tel:${profile.phoneRaw}`}
-                    className="inline-flex items-center gap-2 rounded-full border border-paper/20 px-5 py-3 text-sm font-medium text-paper/75 transition hover:border-paper/50 hover:text-paper"
+                    className="inline-flex items-center gap-2 rounded-full border border-paper/20 px-5 py-3 text-sm font-medium text-paper/85 transition hover:border-paper/50 hover:text-paper"
                   >
                     Appeler
                   </a>
                   <a
-                    href="/CV_Esso-wazam_Godson_PATAM.pdf"
-                    download
-                    className="inline-flex items-center gap-2 rounded-full border border-paper/20 px-5 py-3 text-sm font-medium text-paper/75 transition hover:border-paper/50 hover:text-paper"
+                    href="/CV_Esso-wazam_Godson_PATAM.pdf?v=2"
+                    download="CV_Esso-wazam_Godson_PATAM.pdf"
+                    aria-label="Télécharger mon CV au format PDF"
+                    className="inline-flex items-center gap-2 rounded-full border border-paper/20 px-5 py-3 text-sm font-medium text-paper/85 transition hover:border-paper/50 hover:text-paper"
                   >
-                    Mon CV
+                    Télécharger mon CV
                     <Download className="size-4" />
                   </a>
                 </div>
@@ -150,7 +151,7 @@ export function Contact() {
 
             <div className="lg:col-span-6">
               <Reveal delay={0.12}>
-                <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-paper/35">
+                <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-paper/55">
                   Retrouvez-moi
                 </p>
               </Reveal>
@@ -171,15 +172,15 @@ export function Contact() {
                           style={{ backgroundColor: social.color }}
                         />
                         <span className="min-w-0">
-                          <span className="block text-sm font-medium text-paper/80">
+                          <span className="block text-sm font-medium text-paper/90">
                             {social.name}
                           </span>
-                          <span className="block truncate font-mono text-[8px] tracking-[0.04em] text-paper/30">
+                          <span className="block truncate font-mono text-[11px] tracking-[0.04em] text-paper/50">
                             {social.handle}
                           </span>
                         </span>
                       </span>
-                      <ArrowUpRight className="size-3.5 shrink-0 text-paper/25 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
+                      <ArrowUpRight className="size-3.5 shrink-0 text-paper/45 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
                     </a>
                   </Reveal>
                 ))}
@@ -187,7 +188,7 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="mt-12 flex flex-col gap-3 border-t border-paper/10 pt-5 font-mono text-[8px] uppercase tracking-[0.15em] text-paper/30 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-12 flex flex-col gap-3 border-t border-paper/10 pt-5 font-mono text-[11px] uppercase tracking-[0.15em] text-paper/50 sm:flex-row sm:items-center sm:justify-between">
             <span>{profile.fullName}</span>
             <span>Lomé · Togo · GMT</span>
             <span className="flex items-center gap-1.5">
