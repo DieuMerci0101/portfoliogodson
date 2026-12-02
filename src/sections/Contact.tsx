@@ -39,7 +39,7 @@ export function Contact() {
               href="/CV_Esso-wazam_Godson_PATAM.pdf?v=2"
               download="CV_Esso-wazam_Godson_PATAM.pdf"
               aria-label="Télécharger mon CV au format PDF"
-              className="mt-8 inline-flex items-center gap-2 rounded-full border border-line bg-paper-soft px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-ink/30"
+              className="mt-8 inline-flex items-center gap-2 rounded-full border border-line bg-paper-soft px-6 py-3.5 text-sm font-semibold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-accent hover:text-accent"
             >
               Télécharger mon CV
               <Download className="size-4" />
@@ -60,7 +60,7 @@ export function Contact() {
                   href={social.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="group flex items-center justify-between gap-4 py-3.5 text-base font-medium text-ink transition-colors hover:text-accent"
+                  className="group flex items-center justify-between gap-4 py-3.5 text-base font-medium text-ink transition-all duration-300 hover:pl-1 hover:text-accent"
                 >
                   <span>{social.name}</span>
                   <ArrowUpRight className="size-4 shrink-0 text-ink/50 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />

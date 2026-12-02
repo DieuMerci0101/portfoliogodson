@@ -52,6 +52,7 @@ export const socials = [
 export const navLinks = [
   { label: 'À propos', href: '#apropos' },
   { label: 'Projets', href: '#projets' },
+  { label: 'Expérience', href: '#experience' },
   { label: 'Services', href: '#services' },
   { label: 'Contact', href: '#contact' },
 ]
@@ -135,6 +136,53 @@ export const projects: Project[] = [
     image: '/projects/locomo.jpg',
     href: 'https://locomo-app.vercel.app/',
     year: '2026',
+  },
+]
+
+export type TimelineEntry = {
+  date: string
+  title: string
+  company: string
+  description: string
+}
+
+export const experiences: TimelineEntry[] = [
+  {
+    date: 'Juin 2026 – Sept. 2026',
+    title: 'Développeur Full-Stack',
+    company: 'Numerum Dev Center, Adidogomé — Lomé',
+    description:
+      "Développement de Togo Truck Connect, plateforme de mise en relation entre transporteurs et clients, et d'Eventia, plateforme événementielle avec billetterie, paiements et contrôle d'accès par QR code",
+  },
+  {
+    date: 'Juin 2025 – Août 2025',
+    title: 'Développeur Full-Stack',
+    company: 'KofCorporation, Agoè Minamadou — Lomé',
+    description:
+      "Conception de LocoMo, plateforme de rééducation intelligente, et d'applications web de gestion de projets, de tâches et de produits, ainsi que de mon portfolio personnel",
+  },
+]
+
+export const education: TimelineEntry[] = [
+  {
+    date: '2023 – 2026',
+    title: 'Licence en Génie Logiciel',
+    company: 'Institut Polytechnique Defitech — Lomé, Togo',
+    description:
+      "Formation en génie logiciel couvrant l'algorithmique, les bases de données, les réseaux et le développement d'applications web et mobiles",
+  },
+  {
+    date: 'Déc. 2025',
+    title: 'Attestation de participant',
+    company: 'Compassion International Togo, CFDEPT — Adakapké (Kpélé)',
+    description:
+      'Formation intensive de 7 jours axée sur le leadership, la discipline personnelle, le travail en équipe, la solidarité et la résilience',
+  },
+  {
+    date: 'Nov. 2025',
+    title: 'Certifications Coursera',
+    company: 'Coursera, en ligne',
+    description: 'Gestion de projet, cloud computing et cybersécurité',
   },
 ]
 

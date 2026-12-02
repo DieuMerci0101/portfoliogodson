@@ -22,8 +22,8 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={0.08}>
-            <h1 className="mt-4 font-display text-[clamp(3rem,7vw,5.6rem)] font-bold leading-[0.98] tracking-[-0.04em]">
-              Godson Patam
+            <h1 className="mt-4 font-display text-[clamp(2.5rem,6vw,4.6rem)] font-bold uppercase leading-[0.98] tracking-[-0.04em]">
+              GODSONDEV
             </h1>
           </Reveal>
 
@@ -43,14 +43,14 @@ export function Hero() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#projets"
-                className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-paper transition-colors hover:bg-ink-soft"
+                className="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-paper transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent hover:shadow-[0_18px_35px_-20px_rgba(196,85,47,0.9)]"
               >
                 Voir mes projets
-                <ArrowUpRight className="size-4" />
+                <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-full border border-line bg-paper-soft px-6 py-3.5 text-sm font-semibold text-ink transition-colors hover:border-ink/30"
+                className="inline-flex items-center gap-2 rounded-full border border-line bg-paper-soft px-6 py-3.5 text-sm font-semibold text-ink transition-all duration-300 hover:-translate-y-0.5 hover:border-accent hover:text-accent"
               >
                 Me contacter
               </a>
@@ -65,20 +65,20 @@ export function Hero() {
         </div>
 
         <Reveal delay={0.16} y={24}>
-          <div className="relative mx-auto w-full max-w-[30rem] lg:max-w-none lg:pl-6">
+          <div className="group relative mx-auto w-full max-w-[30rem] lg:max-w-none lg:pl-6">
             <div
               aria-hidden="true"
-              className="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-accent lg:hidden"
+              className="absolute inset-0 translate-x-3 translate-y-3 rounded-[2rem] bg-accent transition-transform duration-500 group-hover:translate-x-4 group-hover:translate-y-4 lg:hidden"
             />
             <div
               aria-hidden="true"
-              className="absolute -bottom-5 -right-5 hidden h-full w-full rounded-[2rem] border-2 border-ink/20 lg:block"
+              className="absolute -bottom-5 -right-5 hidden h-full w-full rounded-[2rem] border-2 border-ink/20 transition-transform duration-500 group-hover:-translate-x-1 group-hover:-translate-y-1 lg:block"
             />
-            <div className="relative overflow-hidden rounded-[2rem] border-[10px] border-paper-soft bg-mist shadow-[0_35px_90px_-35px_rgba(17,17,17,0.55)]">
+            <div className="relative overflow-hidden rounded-[2rem] border-[10px] border-paper-soft bg-mist shadow-[0_35px_90px_-35px_rgba(17,17,17,0.55)] transition-shadow duration-500 group-hover:shadow-[0_45px_110px_-35px_rgba(17,17,17,0.65)]">
               <img
                 src="/photo-godson.jpg"
                 alt="Portrait de Godson Patam, développeur full-stack"
-                className="aspect-[4/5] w-full object-cover object-[50%_15%]"
+                className="aspect-[4/5] w-full object-cover object-[50%_15%] transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 fetchPriority="high"
               />
             </div>

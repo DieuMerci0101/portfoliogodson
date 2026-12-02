@@ -18,7 +18,7 @@ export function SocialLinks({ dark = false, className = '', size = 'md' }: Socia
           rel="noreferrer"
           aria-label={social.name}
           title={social.name}
-          className={`grid place-items-center rounded-full border transition-all duration-300 hover:-translate-y-0.5 ${
+          className={`group grid place-items-center rounded-full border transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 ${
             size === 'sm' ? 'size-10' : 'size-11'
           } ${
             dark
@@ -26,7 +26,7 @@ export function SocialLinks({ dark = false, className = '', size = 'md' }: Socia
               : 'border-ink/15 text-ink hover:border-ink hover:bg-ink hover:text-paper'
           }`}
         >
-          <BrandIcon name={social.name} className={size === 'sm' ? 'size-3.5' : 'size-4'} />
+          <BrandIcon name={social.name} className={`${size === 'sm' ? 'size-3.5' : 'size-4'} transition-transform duration-300 group-hover:scale-110`} />
         </a>
       ))}
     </div>

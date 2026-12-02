@@ -36,11 +36,11 @@ export function Services() {
 
             return (
               <Reveal key={service.title} delay={Math.min(index * 0.05, 0.2)}>
-                <div className="h-full rounded-2xl border border-line bg-paper-soft p-6 md:p-7">
-                  <span className="grid size-11 place-items-center rounded-xl bg-ink text-paper">
+                <div className="group h-full rounded-2xl border border-line bg-paper-soft p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/40 hover:shadow-[0_24px_50px_-35px_rgba(17,17,17,0.5)] md:p-7">
+                  <span className="grid size-11 place-items-center rounded-xl bg-ink text-paper transition-all duration-300 group-hover:-rotate-6 group-hover:scale-105 group-hover:bg-accent">
                     <Icon className="size-5" strokeWidth={1.8} />
                   </span>
-                  <h3 className="mt-5 font-display text-lg font-semibold tracking-[-0.02em] md:text-xl">
+                  <h3 className="mt-5 font-display text-lg font-semibold tracking-[-0.02em] transition-colors duration-300 group-hover:text-accent md:text-xl">
                     {service.title}
                   </h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-ink/80">

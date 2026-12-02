@@ -43,9 +43,9 @@ export function Navbar() {
         <a
           href="#top"
           onClick={() => setOpen(false)}
-          className="font-display text-xl font-bold tracking-tight md:text-2xl"
+          className="font-display text-lg font-bold uppercase tracking-[-0.03em] transition-colors duration-300 hover:text-accent md:text-xl"
         >
-          Godson
+          GODSONDEV
         </a>
 
         <nav aria-label="Navigation principale" className="hidden items-center gap-7 md:flex lg:gap-9">
@@ -54,14 +54,14 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               aria-current={active === link.href ? 'page' : undefined}
-              className={`relative py-2 text-[15px] font-semibold transition-colors ${
-                active === link.href ? 'text-accent' : 'text-ink/75 hover:text-ink'
+              className={`group relative py-2 text-[15px] font-semibold transition-colors duration-300 ${
+                active === link.href ? 'text-accent' : 'text-ink/75 hover:text-accent'
               }`}
             >
               {link.label}
               <span
                 aria-hidden="true"
-                className={`absolute inset-x-0 bottom-0 h-[2px] origin-left rounded-full bg-accent transition-transform duration-300 ${
+                className={`absolute inset-x-0 bottom-0 h-[2px] origin-left rounded-full bg-accent transition-transform duration-300 group-hover:scale-x-100 ${
                   active === link.href ? 'scale-x-100' : 'scale-x-0'
                 }`}
               />
@@ -75,7 +75,7 @@ export function Navbar() {
           aria-expanded={open}
           aria-controls="menu-mobile"
           aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'}
-          className="grid size-11 place-items-center rounded-full border-2 border-ink/15 bg-paper-soft text-ink transition-colors hover:border-ink/35 md:hidden"
+          className="grid size-11 place-items-center rounded-full border-2 border-ink/15 bg-paper-soft text-ink transition-all duration-300 hover:border-ink hover:bg-ink hover:text-paper md:hidden"
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>
@@ -98,7 +98,7 @@ export function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className={`border-b border-line py-3.5 text-lg font-semibold last:border-b-0 ${
+                  className={`border-b border-line py-3.5 text-lg font-semibold transition-colors duration-300 last:border-b-0 hover:text-accent ${
                     active === link.href ? 'text-accent' : 'text-ink'
                   }`}
                 >

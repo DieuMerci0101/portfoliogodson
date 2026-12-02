@@ -38,7 +38,7 @@ export function Projects() {
                 href={project.href}
                 target="_blank"
                 rel="noreferrer"
-                className="project-card group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-paper-soft transition-colors hover:border-ink/25"
+                className="project-card group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-paper-soft transition-all duration-300 hover:-translate-y-1.5 hover:border-accent/40 hover:shadow-[0_30px_60px_-40px_rgba(17,17,17,0.55)]"
               >
                 <div className="overflow-hidden bg-mist">
                   <img
@@ -55,7 +55,7 @@ export function Projects() {
                     <span>{project.year}</span>
                   </div>
 
-                  <h3 className="mt-3 font-display text-xl font-semibold tracking-[-0.02em] md:text-2xl">
+                  <h3 className="mt-3 font-display text-xl font-semibold tracking-[-0.02em] transition-colors duration-300 group-hover:text-accent md:text-2xl">
                     {project.title}
                   </h3>
 
@@ -67,7 +67,7 @@ export function Projects() {
                     <span className="text-[13px] text-ink/70">
                       {project.tags.slice(0, 3).join(', ')}
                     </span>
-                    <span className="grid size-9 shrink-0 place-items-center rounded-full border border-line transition-colors group-hover:border-ink group-hover:bg-ink group-hover:text-paper">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-full border border-line transition-all duration-300 group-hover:rotate-6 group-hover:border-ink group-hover:bg-ink group-hover:text-paper">
                       <ArrowUpRight className="size-4" />
                     </span>
                   </div>
