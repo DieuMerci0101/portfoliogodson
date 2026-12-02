@@ -4,8 +4,8 @@ export const profile = {
   fullName: 'Esso-wazam Godson PATAM',
   role: 'Développeur Full-Stack',
   tagline:
-    "Je conçois des sites et applications web rapides, soignés et pensés pour l'utilisateur.",
-  bio: "Développeur full-stack basé à Lomé, j'aide les marques et les entrepreneurs à transformer leurs idées en applications web claires, rapides et agréables à utiliser.",
+    "Je conçois des sites et applications web rapides, soignés et pensés pour l'utilisateur",
+  bio: "Développeur full-stack basé à Lomé, j'aide les marques et les entrepreneurs à transformer leurs idées en applications web claires, rapides et agréables à utiliser",
   location: 'Lomé, Togo',
   email: 'patgodson01@gmail.com',
 }
@@ -75,7 +75,7 @@ export const projects: Project[] = [
     title: 'Togo Truck Connect',
     category: 'Full-stack',
     description:
-      'Plateforme de mise en relation entre transporteurs et clients, pensée pour simplifier la logistique au Togo.',
+      'Plateforme de mise en relation entre transporteurs et clients, pensée pour simplifier la logistique au Togo',
     tags: ['React', 'NestJS', 'PostgreSQL', 'API REST'],
     image: '/projects/togo-truck-connect.jpg',
     href: 'https://frontend-truck-zone-togo.vercel.app/',
@@ -86,7 +86,7 @@ export const projects: Project[] = [
     title: 'Eventia',
     category: 'Full-stack',
     description:
-      "Plateforme événementielle complète : billetterie, paiements et contrôle d'accès par QR code.",
+      "Plateforme événementielle complète : billetterie, paiements et contrôle d'accès par QR code",
     tags: ['React', 'NestJS', 'PostgreSQL', 'QR Code'],
     image: '/projects/eventia.jpg',
     href: 'https://eventia-beige.vercel.app',
@@ -97,7 +97,7 @@ export const projects: Project[] = [
     title: 'Gestion de projets & tâches',
     category: 'Full-stack',
     description:
-      'Application web de pilotage de projets et de tâches, avec une interface claire et une API performante.',
+      'Application web de pilotage de projets et de tâches, avec une interface claire et une API performante',
     tags: ['React', 'FastAPI', 'Python', 'API REST'],
     image: '/projects/gestion-projet.jpg',
     href: 'https://frontend-gestion-projet.vercel.app/',
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     title: 'Gestion de produits',
     category: 'Full-stack',
     description:
-      'Interface d’administration et API pour gérer un catalogue produits de bout en bout.',
+      'Interface d’administration et API pour gérer un catalogue produits de bout en bout',
     tags: ['React', 'API REST', 'CRUD'],
     image: '/projects/gestion-produit.jpg',
     href: 'https://frontend-produit.vercel.app/',
@@ -119,7 +119,7 @@ export const projects: Project[] = [
     title: 'Portfolio personnel',
     category: 'Front-end',
     description:
-      'Portfolio sobre et rapide pour présenter mon profil, mes projets et mes services.',
+      'Portfolio sobre et rapide pour présenter mon profil, mes projets et mes services',
     tags: ['React', 'TypeScript', 'Tailwind CSS'],
     image: '/projects/portfolio-godson.jpg',
     href: 'https://portfoliogodson-jhsv.vercel.app/',
@@ -130,7 +130,7 @@ export const projects: Project[] = [
     title: 'LocoMo',
     category: 'Full-stack',
     description:
-      'Application de rééducation à domicile : coach IA vocal, détection de mouvement et suivi de progression.',
+      'Application de rééducation à domicile : coach IA vocal, détection de mouvement et suivi de progression',
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'MediaPipe Pose', 'PWA'],
     image: '/projects/locomo.jpg',
     href: 'https://locomo-app.vercel.app/',
@@ -142,25 +142,25 @@ export const services = [
   {
     title: 'Sites & applications web',
     description:
-      'Des sites et applications sur mesure, du premier écran à la mise en production.',
+      'Des sites et applications sur mesure, du premier écran à la mise en production',
     icon: 'code',
   },
   {
     title: 'API & back-end',
     description:
-      'Des API solides et des bases de données bien pensées pour faire tourner votre produit.',
+      'Des API solides et des bases de données bien pensées pour faire tourner votre produit',
     icon: 'server',
   },
   {
     title: 'Design & contenus',
     description:
-      'Des interfaces claires, des identités visuelles et des contenus qui donnent envie.',
+      'Des interfaces claires, des identités visuelles et des contenus qui donnent envie',
     icon: 'palette',
   },
   {
     title: 'Maintenance & suivi',
     description:
-      'Un produit qui reste rapide, fiable et à jour, même après la mise en ligne.',
+      'Un produit qui reste rapide, fiable et à jour, même après la mise en ligne',
     icon: 'wrench',
   },
 ] as const

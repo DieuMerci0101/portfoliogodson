@@ -13,14 +13,14 @@ export function Contact() {
 
           <Reveal delay={0.08}>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-[-0.03em] md:text-5xl">
-              Un projet en tête ?
+              Travaillons ensemble
             </h2>
           </Reveal>
 
           <Reveal delay={0.14}>
             <p className="mt-4 max-w-lg text-base leading-relaxed text-ink/85 md:text-lg">
-              Écrivez-moi pour discuter de votre projet ou simplement échanger. Je réponds
-              rapidement.
+              Écrivez-moi pour discuter de votre projet ou simplement échanger — je réponds
+              rapidement
             </p>
           </Reveal>
 

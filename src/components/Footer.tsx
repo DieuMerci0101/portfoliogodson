@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="border-t border-line px-5 py-8 md:px-8">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-ink/70">
-          © 2026 {profile.fullName} · {profile.location}
+          © 2026 {profile.fullName}, {profile.location}
         </p>
         <a
           href="#top"

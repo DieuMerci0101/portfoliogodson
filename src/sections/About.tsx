@@ -13,7 +13,7 @@ export function About() {
         <div>
           <Reveal delay={0.08}>
             <h2 className="max-w-2xl font-display text-3xl font-bold leading-tight tracking-[-0.03em] md:text-5xl">
-              Je conçois des produits web simples et solides.
+              Je conçois des produits web simples et solides
             </h2>
           </Reveal>
 
@@ -25,8 +25,8 @@ export function About() {
 
           <Reveal delay={0.2}>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/80 md:text-lg">
-              Mon approche tient en trois mots : comprendre, construire, soigner. Du design à la
-              mise en ligne, je m'occupe de tout avec le souci du détail.
+              Mon approche tient en trois mots : comprendre, construire, soigner — du design à la
+              mise en ligne, je m'occupe de tout avec le souci du détail
             </p>
           </Reveal>
 

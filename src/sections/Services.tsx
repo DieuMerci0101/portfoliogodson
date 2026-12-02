@@ -20,7 +20,7 @@ export function Services() {
 
         <Reveal delay={0.08}>
           <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold tracking-[-0.03em] md:text-5xl">
-            Ce que je peux faire pour vous.
+            Ce que je peux faire pour vous
           </h2>
         </Reveal>
 

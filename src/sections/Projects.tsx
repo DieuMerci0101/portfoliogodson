@@ -13,7 +13,7 @@ export function Projects() {
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="mt-3 font-display text-3xl font-bold tracking-[-0.03em] md:text-5xl">
-                Quelques réalisations.
+                Quelques réalisations
               </h2>
             </Reveal>
           </div>
@@ -65,7 +65,7 @@ export function Projects() {
 
                   <div className="mt-5 flex items-center justify-between gap-4 border-t border-line pt-4">
                     <span className="text-[13px] text-ink/70">
-                      {project.tags.slice(0, 3).join(' · ')}
+                      {project.tags.slice(0, 3).join(', ')}
                     </span>
                     <span className="grid size-9 shrink-0 place-items-center rounded-full border border-line transition-colors group-hover:border-ink group-hover:bg-ink group-hover:text-paper">
                       <ArrowUpRight className="size-4" />
