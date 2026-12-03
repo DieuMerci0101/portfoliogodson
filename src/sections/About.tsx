@@ -10,7 +10,7 @@ export function About() {
   return (
     <section id="apropos" className="border-t border-line px-5 py-16 md:px-8 md:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
-        <Reveal>
+        <Reveal className="hidden lg:block">
           <div className="group relative mx-auto w-full max-w-[24rem] lg:max-w-none">
             <div
               aria-hidden="true"
@@ -22,10 +22,10 @@ export function About() {
             />
             <div className="relative z-10 overflow-hidden rounded-[2rem] border-[10px] border-paper-soft bg-mist shadow-[0_35px_80px_-40px_rgba(17,17,17,0.5)] transition-shadow duration-500 group-hover:shadow-[0_45px_100px_-40px_rgba(17,17,17,0.6)]">
               <img
-                src="/photo-godson.jpg"
+                src="/photo-about.jpg"
                 alt="Portrait de Godson Patam, développeur full-stack"
                 loading="lazy"
-                className="aspect-[4/5] w-full object-cover object-[50%_18%] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                className="aspect-[3/4] w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.02]"
               />
             </div>
           </div>
